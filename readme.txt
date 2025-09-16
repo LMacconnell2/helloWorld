@@ -17,6 +17,6 @@ In python, this was accomplished by using triple quotes. (""" """)}
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
 * [ASCII ARt generator](https://patorjk.com/software/taag/)
 * [Python.org](https://www.python.org/)
+* [GitHub Repository](https://github.com/LMacconnell2/helloWorld)
